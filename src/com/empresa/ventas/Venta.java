@@ -8,4 +8,8 @@ public class Venta {
         double total=calcularTotal(producto,cantidad);
         return total - (total*descuento);
     }
+    public double calcularImpuestos(Producto producto,int cantidad,double impuesto){
+        double total=calcularTotal(producto,cantidad);
+        return total + (total* impuesto);
+    }
 }
